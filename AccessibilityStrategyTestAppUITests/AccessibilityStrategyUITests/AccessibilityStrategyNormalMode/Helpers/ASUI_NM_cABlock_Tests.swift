@@ -23,7 +23,7 @@ this case is when { is not followed
 by a linefeed and
      } is preceded by a linefeed
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.f(times: 2, to: "n", on: $0) }
@@ -45,7 +45,7 @@ this case is when { is not followed
 by a linefeed and
      } is preceded by a linefeed
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.f(times: 2, to: "n", on: $0) }

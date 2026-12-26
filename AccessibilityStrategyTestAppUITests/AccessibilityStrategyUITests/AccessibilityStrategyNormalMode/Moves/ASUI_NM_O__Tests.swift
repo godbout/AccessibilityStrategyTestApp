@@ -19,7 +19,7 @@ extension ASUI_NM_O__Tests {
     
     func test_that_for_a_TextField_it_does_nothing() {
         let textInAXFocusedElement = "O shouldn't do anything in a TextField!"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(times: 15, on: $0) }
         
@@ -43,7 +43,7 @@ caret on the first
 line and it should
 still create a line above
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.dollarSign(on: $0) }
@@ -66,7 +66,7 @@ still create a line above
         let textInAXFocusedElement = """
    now indent on the first line
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
 
         let accessibilityElement = applyMoveBeingTested()
@@ -88,7 +88,7 @@ an😄️😄️d O will
 create a n😄️ew line
 abo😄️ve!
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.gj(on: $0) }
@@ -115,7 +115,7 @@ there is now
 
 an empty line
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         applyMove { asNormalMode.gk(on: $0) }
@@ -141,7 +141,7 @@ will be on
 the last empty line
 
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         
@@ -166,7 +166,7 @@ now the caret
 will be on
 the last empty line
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         
@@ -191,7 +191,7 @@ now there's
     some indent
 but it should work
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         applyMove { asNormalMode.gk(on: $0) }
@@ -222,7 +222,7 @@ caret on the first
 line and it should
 still create a line above
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.dollarSign(on: $0) }
@@ -248,7 +248,7 @@ an😄️😄️d O will
 create a n😄️ew line
 abo😄️ve!
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.j(on: $0) }
@@ -275,7 +275,7 @@ caret on the first
 line and it should
 still create a line above
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.dollarSign(on: $0) }
@@ -301,7 +301,7 @@ an😄️😄️d O will
 create a n😄️ew line
 abo😄️ve!
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.j(on: $0) }

@@ -19,7 +19,7 @@ extension ASUI_NM_dj_Tests {
     
     func test_that_if_there_is_only_one_line_it_does_not_do_anything() {
         let textInAXFocusedElement = "one line is not enough for dj 😀️"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         
@@ -41,7 +41,7 @@ extension ASUI_NM_dj_Tests {
 like this line and the following
 one should disappear
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.gk(on: $0) }
@@ -59,7 +59,7 @@ now 🤡️🤡️this is🤡️ get🤡️🤡️ting cool
 becau🤡️se it w🤡️🤡️ill go 🤡️to the🤡️ next
      🤡️o🤡️n b🤡️lank of 🤡️this line
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         
@@ -79,7 +79,7 @@ becau🤡️se it w🤡️🤡️ill go 🤡️to the🤡️ next
 becau🤡️se it w🤡️🤡️ill go 🤡️to the🤡️ next
      🤡️o🤡️n b🤡️lank of 🤡️this line
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.b(on: $0) }
@@ -107,7 +107,7 @@ extension ASUI_NM_dj_Tests {
 becau🤡️se it w🤡️🤡️ill go 🤡️to the🤡️ next
      🤡️o🤡️n b🤡️lank of 🤡️this line
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.b(on: $0) }
@@ -129,7 +129,7 @@ becau🤡️se it w🤡️🤡️ill go 🤡️to the🤡️ next
 becau🤡️se it w🤡️🤡️ill go 🤡️to the🤡️ next
      🤡️o🤡️n b🤡️lank of 🤡️this line
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.b(on: $0) }

@@ -19,7 +19,7 @@ extension ASUI_NM_daSingleQuote_Tests {
 
     func test_that_we_are_passing_the_correct_parameters_to_dQuotedString() {
         let textInAXFocusedElement = "finally dealing with the 'real stuff'!"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.F(to: "l", on: $0) }
         
@@ -37,7 +37,7 @@ extension ASUI_NM_daSingleQuote_Tests {
 ok so there was 'a bug'
 here hehe
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         
@@ -63,7 +63,7 @@ extension ASUI_NM_daSingleQuote_Tests {
         let textInAXFocusedElement = """
 finally dealing with the 'real stuff'!
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.F(to: "l", on: $0) }
         
@@ -82,7 +82,7 @@ finally dealing with the!
         let textInAXFocusedElement = """
 finally dealing with the 'real stuff'!
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.F(to: "l", on: $0) }
         

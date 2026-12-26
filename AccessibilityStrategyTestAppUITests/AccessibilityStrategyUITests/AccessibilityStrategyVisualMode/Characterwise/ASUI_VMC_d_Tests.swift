@@ -27,7 +27,7 @@ all that VM d does
 in characterwi😂️e is deleting
 the selection!
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         applyMove { asNormalMode.k(on: $0) }
@@ -52,7 +52,7 @@ if deleting the last character of
 x
 should go back to line end limit
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.k(on: $0) }
@@ -76,7 +76,7 @@ there's gonna be an empty line
 
 ⛱️ight above
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.gk(on: $0) }
@@ -99,7 +99,7 @@ if deleting the last character of
 a line before the linefeed the ⛱️caret
 should go back to line end limit
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.k(on: $0) }
@@ -125,7 +125,7 @@ same as above
 but on multiple
 lines this time
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.gk(on: $0) }
@@ -151,7 +151,7 @@ own empty
     line
 
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asVisualMode.vFromNormalMode(on: $0) }
@@ -182,7 +182,7 @@ all that VM d does
 in characterwi😂️e is deleting
 the selection!
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         applyMove { asNormalMode.k(on: $0) }
@@ -208,7 +208,7 @@ all that VM d does
 in characterwi😂️e is deleting
 the selection!
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         applyMove { asNormalMode.k(on: $0) }

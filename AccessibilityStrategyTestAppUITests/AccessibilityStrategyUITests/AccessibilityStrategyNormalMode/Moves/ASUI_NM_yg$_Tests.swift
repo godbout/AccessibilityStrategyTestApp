@@ -16,7 +16,7 @@ extension ASUI_NM_yg$_Tests {
 
     func test_that_if_the_ScreenLine_does_not_end_with_a_Newline_it_copies_from_the_caretLocation_to_the_LineEndLimit_included_and_does_not_Bip_and_sets_the_LastYankStyle_to_Characterwise() {
         let textInAXFocusedElement = "hehe i forgot to change the content of this string LOL"
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(times: 7, on: $0) }
         copyToClipboard(text: "some fake shit")
@@ -39,7 +39,7 @@ ok so another long one because
 screenlines and now we gonna have
 linefeeds also finally
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.b(on: $0) }
@@ -63,7 +63,7 @@ ok so another long one because
 
 but now there's an empty line
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 2, on: $0) }
         copyToClipboard(text: "some fake shit")

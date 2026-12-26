@@ -10,7 +10,7 @@ extension OtherCasesTests {
     
     func test_that_in_normal_setting_we_grab_a_correct_AccessibilityTextElement_from_a_TextField() {
         let textInAXFocusedElement = "here's some nice words for you"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         app.textFields.firstMatch.typeKey(.leftArrow, modifierFlags: [.option])
         app.textFields.firstMatch.typeKey(.leftArrow, modifierFlags: [.option, .shift])
@@ -44,7 +44,7 @@ of course 💩️💩️💩️
 because that's its
 life
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         app.textFields.firstMatch.typeKey(.upArrow, modifierFlags: [])
         app.textFields.firstMatch.typeKey(.upArrow, modifierFlags: [.shift])

@@ -21,7 +21,7 @@ extension ASUI_NM_dQuotedString_Tests {
     
     func test_that_the_block_cursor_is_repositioned_correctly_after_the_deletion() {
         let textInAXFocusedElement = "finally dealing with the 'real stuff'!"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.F(to: "l", on: $0) }
         
@@ -35,7 +35,7 @@ extension ASUI_NM_dQuotedString_Tests {
         
     func test_that_if_no_QuotedString_is_found_then_it_does_nothing() {
         let textInAXFocusedElement = "those shits work on ' single lines not on multiple lines"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         applyMove { asNormalMode.b(times: 10, on: $0) }
@@ -58,7 +58,7 @@ extension ASUI_NM_dQuotedString_Tests {
         let textInAXFocusedElement = """
 finally dealing with the 'real stuff'!
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.F(to: "l", on: $0) }
         
@@ -77,7 +77,7 @@ finally dealing with the ''!
         let textInAXFocusedElement = """
 finally dealing with the 'real stuff'!
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.F(to: "l", on: $0) }
         

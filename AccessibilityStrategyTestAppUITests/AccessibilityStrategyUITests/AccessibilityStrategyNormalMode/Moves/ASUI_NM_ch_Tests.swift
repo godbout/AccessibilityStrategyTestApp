@@ -24,7 +24,7 @@ should be awesome to use
   😂️ctually nobody uses counts
 LMAO
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.f(to: "u", on: $0) }
@@ -50,7 +50,7 @@ should be awesome to use
   😂️ctually nobody uses counts
 LMAO
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 3, on: $0) }
         applyMove { asNormalMode.f(to: "u", on: $0) }
@@ -77,7 +77,7 @@ extension ASUI_NM_ch_Tests {
     
     func test_that_in_normal_setting_it_deletes_the_character_before_the_caretLocation() {
         let textInAXFocusedElement = " ch to delete a char😂️cter on the left"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.F(to: "c", on: $0) }
         
@@ -101,7 +101,7 @@ so we're at the start of the second line
 and a shouldn't get deleted and
 we should stay there
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 2, on: $0) }
         
@@ -126,7 +126,7 @@ extension ASUI_NM_ch_Tests {
 
     func test_that_when_it_is_called_in_PGR_Mode_it_does_delete_or_paste_in_UI_Elements_receptive_to_PGR() {
         let textInAXFocusedElement = "ch should delete the correct character"
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(on: $0) }
         
@@ -139,7 +139,7 @@ extension ASUI_NM_ch_Tests {
     
     func test_that_when_it_is_called_in_PGR_Mode_it_does_delete_or_paste_and_once_only_in_UI_Elements_NOT_receptive_to_PGR() {
         let textInAXFocusedElement = "ch should delete the correct character"
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(on: $0) }
         

@@ -17,7 +17,7 @@ extension ASUI_NM_g0_Tests {
     
     func test_that_in_normal_setting_it_moves_the_caret_position_to_the_first_character_of_the_line() {
         let textInAXFocusedElement = "g0 should send us to the beginning of the screen line"
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(on: $0) }
         
@@ -40,7 +40,7 @@ multiline
 where we gonna test g0
 and again this is for screen lines 😀️y friend so this line is long!
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(on: $0) }
         

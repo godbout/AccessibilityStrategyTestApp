@@ -27,7 +27,7 @@ for dd because well
 right?
 hehe :D
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.j(on: $0) }
@@ -56,7 +56,7 @@ someone asked so why not
 right?
 hehe :D
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.j(on: $0) }
@@ -87,7 +87,7 @@ someone asked so why not
 right?
 hehe :D
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.j(on: $0) }
@@ -111,7 +111,7 @@ extension ASUI_NM_dd_Tests {
     
     func test_that_in_normal_setting_it_deletes_the_whole_line() {
         let textInAXFocusedElement = "this is a line to be deleted"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
        
         let accessibilityElement = applyMoveBeingTested()
@@ -123,7 +123,7 @@ extension ASUI_NM_dd_Tests {
     
     func test_that_if_the_line_is_empty_it_does_not_crash() {
         let textInAXFocusedElement = ""
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
        
         let accessibilityElement = applyMoveBeingTested()
@@ -145,7 +145,7 @@ the caret should go down
 2️⃣️ the next line
 somehow
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         
@@ -162,7 +162,7 @@ if someBullshit == true {
     😀️s = yeah
 }
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.e(on: $0) }
@@ -180,7 +180,7 @@ if someBullshit == true {
 \tbs = yeah
 }
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.e(on: $0) }
@@ -198,7 +198,7 @@ for example
   🇫🇷️t should stop
 after the two spaces
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         
@@ -215,7 +215,7 @@ this one
     🌲️s a tough
 one
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         
         let accessibilityElement = applyMoveBeingTested()
@@ -232,7 +232,7 @@ then there is no firstNonBlank so we need
           
 to stop at the end limit of the line
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.ge(on: $0) }
@@ -257,7 +257,7 @@ dd here and we suppose
       to go to non blank of the line
          
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.gk(on: $0) }
@@ -281,7 +281,7 @@ own empty
     😄️ine
 
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         
@@ -311,7 +311,7 @@ for example
   🇫🇷️t should stop
 after the two spaces
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.w(on: $0) }
@@ -334,7 +334,7 @@ this one
     🌲️s a tough
 one
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         
@@ -375,7 +375,7 @@ for example
   🇫🇷️t should stop
 after the two spaces
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.w(on: $0) }
@@ -398,7 +398,7 @@ this one
     🌲️s a tough
 one
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         

@@ -16,7 +16,7 @@ extension ASUI_NM_yg0_Tests {
 
     func test_that_in_normal_setting_it_copies_from_the_ScreenLineStart_to_the_caretLocation_and_does_not_Bip_and_sets_the_LastYankStyle_to_Characterwise() {
         let textInAXFocusedElement = "yg0 is like y0 except that it works on screen lines!!!"
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(on: $0) }
         copyToClipboard(text: "some fake shit")
@@ -39,7 +39,7 @@ so this has to be a bit longer than the other one
 
 and maybe a little here too coz ScreenLines
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 2, on: $0) }
         copyToClipboard(text: "some fake shit")

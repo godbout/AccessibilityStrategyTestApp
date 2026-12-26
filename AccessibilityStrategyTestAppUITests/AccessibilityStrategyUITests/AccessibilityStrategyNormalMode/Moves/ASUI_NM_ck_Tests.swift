@@ -19,7 +19,7 @@ extension ASUI_NM_ck_Tests {
     
     func test_that_if_the_caret_is_on_the_firstLine_it_does_not_move() {
         let textInAXFocusedElement = "the caret is on the  😂️ first line"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(times: 3, on: $0) }
         
@@ -44,7 +44,7 @@ come on ck is useful
 sometimes
 no?
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0 ) }
         applyMove { asNormalMode.b(times: 2, on: $0) }
@@ -70,7 +70,7 @@ this moves does not go to the
    beginning of the line actually
 but to the first non blank
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0 ) }
         applyMove { asNormalMode.b(times: 2, on: $0) }
@@ -95,7 +95,7 @@ this moves does not go to the
                         
 but to the first non blank
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0 ) }
         applyMove { asNormalMode.b(times: 2, on: $0) }
@@ -125,7 +125,7 @@ but the indent should
    i delete a line
 be kept
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(on: $0) }
         
@@ -147,7 +147,7 @@ but the indent should
    i delete a line
 be kept
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(on: $0) }
         

@@ -21,7 +21,7 @@ extension ASUI_NM_dABlock_Tests {
     
     func test_that_if_there_is_no_block_found_the_caretLocation_does_not_move() {
         let textInAXFocusedElement = "no block here"
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(on: $0) }
 
@@ -34,7 +34,7 @@ extension ASUI_NM_dABlock_Tests {
     
     func test_that_if_the_block_is_on_a_same_line_it_repositions_the_caretLocation_correctly() {
         let textInAXFocusedElement = "now th😄️at is ( some stuff 😄️😄️😄️on the same ) line😄️"
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(times: 5, on: $0) }
 
@@ -57,7 +57,7 @@ this case is when { is not followed
 by a linefeed
 and } is not preceded by a linefeed
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 2, on: $0) }
 
@@ -74,7 +74,7 @@ this case is when { is not followed
 by a linefeed and
      } is preceded by a linefeed
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 2, on: $0) }
 
@@ -91,7 +91,7 @@ this work when [
 is followed by a linefeed
 and ] is not preceded by a linefeed
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 2, on: $0) }
 
@@ -108,7 +108,7 @@ this case is when (
 is followed by a linefeed and
 ) is preceded by a linefeed
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 2, on: $0) }
 
@@ -127,7 +127,7 @@ is followed by a linefeed and
 
 and more
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 2, on: $0) }
 
@@ -144,7 +144,7 @@ hehe
 this is < a funny >
 one hehe
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 2, on: $0) }
 

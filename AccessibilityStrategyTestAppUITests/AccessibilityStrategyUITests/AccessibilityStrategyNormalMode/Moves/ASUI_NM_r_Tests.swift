@@ -17,7 +17,7 @@ extension ASUI_NM_r_Tests {
     
     func test_that_it_implements_the_count_system() {
         let textInAXFocusedElement = "we goNNa moVe in tHere with count 🈹️ awww"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         applyMove { asNormalMode.F(to: "g", on: $0) }
@@ -37,7 +37,7 @@ extension ASUI_NM_r_Tests {
 we goNNa moVe in tHere with count awww
 and one more line
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.w(on: $0) }
@@ -62,7 +62,7 @@ extension ASUI_NM_r_Tests {
 
     func test_that_in_normal_setting_it_replaces_the_character_under_the_cursor_with_the_one_given() {
         let textInAXFocusedElement = "gonna replace one of those letters..."
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.B(on: $0) }
         applyMove { asNormalMode.h(on: $0) }
@@ -77,7 +77,7 @@ extension ASUI_NM_r_Tests {
 
     func test_that_it_can_replace_a_letter_by_a_space() {
         let textInAXFocusedElement = "i need more space!"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         
@@ -100,7 +100,7 @@ gonna replace something
 by😀️
 a new line
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.gk(on: $0) }
@@ -125,7 +125,7 @@ now we gonna start the replacement
 move but cancel it with
 escape
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         
@@ -149,7 +149,7 @@ extension ASUI_NM_r_Tests {
     
     func test_that_when_it_is_called_in_PGR_Mode_it_does_delete_or_paste_in_UI_Elements_receptive_to_PGR() {
         let textInAXFocusedElement = "gonna replace one of those letters..."
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.B(on: $0) }
         applyMove { asNormalMode.h(on: $0) }
@@ -167,7 +167,7 @@ extension ASUI_NM_r_Tests {
     // so we use the count, which will make it clear whether we're deleting or pasting too many times
     func test_that_when_it_is_called_in_PGR_Mode_it_does_delete_or_paste_and_once_only_in_UI_Elements_NOT_receptive_to_PGR() {
         let textInAXFocusedElement = "gonna replace one of those letters..."
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.B(on: $0) }
         applyMove { asNormalMode.h(on: $0) }

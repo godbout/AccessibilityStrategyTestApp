@@ -21,7 +21,7 @@ extension ASUI_NM_dF__Tests {
     
     func test_that_it_implements_the_count_system() {
         let textInAXFocusedElement = "here we gonna delete up to 🕑️ characters rather than 🦴️!"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         applyMove { asNormalMode.F(to: "u", on: $0) }
@@ -46,7 +46,7 @@ dF on a multiline
 should work
 on a lin😂️
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         
@@ -74,7 +74,7 @@ dF on a multiline
 should work
 on a lin😂️
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.h(on: $0) }
@@ -97,7 +97,7 @@ dF on a multiline
 should work
 on a lin😂️
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.h(on: $0) }

@@ -25,7 +25,7 @@ coz used $ to go end of line📏️
 globalColumnNumber is nil
 """
 
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(text)
         applyMove { asNormalMode.b(on: $0) }
         applyMove { asNormalMode.b(on: $0) }

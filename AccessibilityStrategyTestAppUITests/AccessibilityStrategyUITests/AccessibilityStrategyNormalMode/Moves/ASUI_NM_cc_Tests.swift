@@ -22,7 +22,7 @@ extension ASUI_NM_cc_Tests {
 looks like it's late coz it's getting harder to reason
 but actually it's only 21.43 LMAOOOOOOOO
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.f(to: "h", on: $0) }
@@ -41,7 +41,7 @@ but actually it's only 21.43 LMAOOOOOOOO
     
     func test_that_if_a_file_line_does_not_end_with_a_Newline_it_deletes_up_to_the_end() {
         let textInAXFocusedElement = "yeah exactly, it could be at the end of 🌻️🌻️🌻️ a TextArea or like a TextField like this one"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(times: 10, on: $0) }
         applyMove { asNormalMode.l(on: $0) }
@@ -61,7 +61,7 @@ but the indent should
    i delete a line
 be kept
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         applyMove { asNormalMode.k(on: $0) }
@@ -86,7 +86,7 @@ something
             
   something else
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.dollarSign(on: $0) }
         applyMove { asNormalMode.k(on: $0) }
@@ -116,7 +116,7 @@ but the indent should
    i delete a line
 be kept
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gk(on: $0) }
         
@@ -139,7 +139,7 @@ but the indent should
    i delete a line
 be kept
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gk(on: $0) }
         

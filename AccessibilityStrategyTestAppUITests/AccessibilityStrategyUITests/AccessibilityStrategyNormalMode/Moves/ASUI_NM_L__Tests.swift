@@ -36,7 +36,7 @@ tested
 
 properly!
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         
         let accessibilityElement = applyMoveBeingTested(times: 3)
@@ -68,7 +68,7 @@ tested
 
 properly!
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         
         let accessibilityElement = applyMoveBeingTested(times: 100)
@@ -106,7 +106,7 @@ tested
 
 properly!
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.G(times: 7, on: $0) }
                 
@@ -124,7 +124,7 @@ pretty
 short text
   here
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         
@@ -144,7 +144,7 @@ of shits to
 test
 
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         
@@ -168,7 +168,7 @@ test
 
 
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         
@@ -201,7 +201,7 @@ tested
 
 properly!
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.G(times: 6, on: $0) }
         

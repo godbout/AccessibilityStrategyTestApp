@@ -20,7 +20,7 @@ extension ASUI_NM_cj_Tests {
     
     func test_that_if_the_caret_is_on_the_lastLine_it_does_not_move() {
         let textInAXFocusedElement = "the caret is on the  😂️ last line"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(times: 3, on: $0) }
         applyMove { asNormalMode.b(times: 3, on: $0) }
@@ -46,7 +46,7 @@ come on cj is useful
 sometimes
 no?
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         applyMove { asNormalMode.gk(times: 2, on: $0) }
@@ -72,7 +72,7 @@ come on cj is useful
 😂️ometimes
 no?
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.gk(on: $0) }
@@ -96,7 +96,7 @@ this moves does not go to the
    beginning of the line actually
 but to the first non blank
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 2, on: $0) }
         applyMove { asNormalMode.l(times: 2, on: $0) }
@@ -120,7 +120,7 @@ this moves does not go to the
                         
 but to the first non blank
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 2, on: $0) }
         applyMove { asNormalMode.h(times: 9, on: $0) }
@@ -145,7 +145,7 @@ this moves does not go to the
 but to the first non blank
 but to the first non blank
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 2, on: $0) }
         applyMove { asNormalMode.h(times: 9, on: $0) }
@@ -175,7 +175,7 @@ but the indent should
    i delete a line
 be kept
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gk(on: $0) }
         
@@ -197,7 +197,7 @@ but the indent should
    i delete a line
 be kept
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gk(on: $0) }
         

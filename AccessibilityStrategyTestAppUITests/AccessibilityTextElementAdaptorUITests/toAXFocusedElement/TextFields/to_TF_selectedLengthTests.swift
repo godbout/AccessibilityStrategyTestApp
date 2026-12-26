@@ -24,7 +24,7 @@ class to_TF_selectedLengthTests: ATEA_BaseTests {
         )
         
         let textInAXFocusedElement = text
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         
         let conversionSucceeded = AccessibilityTextElementAdaptor.toAXFocusedElement(from: element)

@@ -24,7 +24,7 @@ ok so here
 we're gonna deal with sentences. and shit. lol.
 are you OK??
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 3, on: $0) }
         applyMove { asNormalMode.e(times: 2, on: $0) }
@@ -59,7 +59,7 @@ ok so here
 we're gonna deal with sentences. and shit. lol.
 are you OK??
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         applyMove { asNormalMode.k(on: $0) }
@@ -87,7 +87,7 @@ ok so here
 we're gonna deal with sentences. and shit. lol.
 are you OK??
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         applyMove { asNormalMode.k(on: $0) }

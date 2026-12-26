@@ -19,7 +19,7 @@ extension ASUI_NM_cF__Tests {
     
     func test_that_it_implements_the_count_system() {
         let textInAXFocusedElement = "here we gonna delete up to 🕑️ characters rather than 🦴️!"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.slash(to: "e up", on: $0) }
@@ -40,7 +40,7 @@ extension ASUI_NM_cF__Tests {
     
     func test_that_in_normal_setting_it_selects_from_the_character_found_to_the_caret() {
         let textInAXFocusedElement = "gonna use cF on that sentence"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         applyMove { asNormalMode.h(times: 3, on: $0) }
@@ -59,7 +59,7 @@ gonna look
 for a character
 that is not there
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.gk(on: $0) }
@@ -90,7 +90,7 @@ cF on a multiline
 should work
 on a 📏️📏️ line
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         
@@ -119,7 +119,7 @@ cF on a multiline
 should work
 on a 📏️📏️ line
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         
@@ -142,7 +142,7 @@ cF on a multiline
 should work
 on a 📏️📏️ line
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         

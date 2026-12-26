@@ -24,7 +24,7 @@ extension ASUI_NM_daWw_Tests {
 like honestly that one should be
    pretty     📏️traight forward if you ask me
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.zero(on: $0) }
@@ -46,7 +46,7 @@ extension ASUI_NM_daWw_Tests {
 like honestly that one should be
    pretty     📏️traight forward if you ask me
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.zero(on: $0) }
@@ -68,7 +68,7 @@ like honestly that one should be
 repositionin🇫🇷️ of
 the block cursor is important!
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.ge(on: $0) }
@@ -86,7 +86,7 @@ the block cursor is important!
     
     func test_that_it_does_not_crash_if_the_text_starts_with_a_single_character_and_we_try_the_move_on_it() {
         let textInAXFocusedElement = "a"
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         
@@ -108,7 +108,7 @@ extension ASUI_NM_daWw_Tests {
 like honestly that one should be
    pretty     📏️traight forward if you ask me
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.zero(on: $0) }
@@ -130,7 +130,7 @@ like honestly that one should be
 like honestly that one should be
    pretty     📏️traight forward if you ask me
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.zero(on: $0) }

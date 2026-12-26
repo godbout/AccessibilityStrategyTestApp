@@ -20,7 +20,7 @@ extension ASUI_NM_tilde_Tests {
     
     func test_that_it_implements_the_count_system() {
         let textInAXFocusedElement = "we goNNa moVe in tHere with count 🈹️ awww"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         applyMove { asNormalMode.F(to: "g", on: $0) }
@@ -38,7 +38,7 @@ extension ASUI_NM_tilde_Tests {
 we goNNa moVe in tHere with count 🈹️ awww
 and one more line
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.w(on: $0) }
@@ -63,7 +63,7 @@ extension ASUI_NM_tilde_Tests {
 
     func test_that_in_normal_setting_it_replaces_a_lowercase_character_by_an_uppercase_one() {
         let textInAXFocusedElement = "gonna replace one of those😂️letters..."
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.B(on: $0) }
         applyMove { asNormalMode.e(on: $0) }
@@ -77,7 +77,7 @@ extension ASUI_NM_tilde_Tests {
     
     func test_that_in_normal_setting_it_replaces_an_uppercase_character_by_a_lowercase_one() {
         let textInAXFocusedElement = "gonna replace one of thosE😂️letters..."
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.B(on: $0) }
         applyMove { asNormalMode.e(on: $0) }
@@ -97,7 +97,7 @@ extension ASUI_NM_tilde_Tests {
     
     func test_that_when_it_is_called_in_PGR_Mode_it_does_delete_or_paste_in_UI_Elements_receptive_to_PGR() {
         let textInAXFocusedElement = "gonna replace one of thOse😂️letters..."
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.B(on: $0) }
         
@@ -110,7 +110,7 @@ extension ASUI_NM_tilde_Tests {
 
     func test_that_when_it_is_called_in_PGR_Mode_it_does_delete_or_paste_and_once_only_in_UI_Elements_NOT_receptive_to_PGR() {
         let textInAXFocusedElement = "gonna replace one of thOse😂️letters..."
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.B(on: $0) }
         

@@ -19,7 +19,7 @@ extension ASUI_NM_gm_Tests {
     
     func test_that_when_the_TextField_has_an_even_number_of_characters_the_move_rounds_up_and_the_block_cursor_ends_up_on_the_next_character_after_the_middle_of_the_line() {
         let textInAXFocusedElement = "yo that line should be long enough ☀️o go over the text field width hey"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         
         applyMove { asNormalMode.gZero(on: $0) }
@@ -32,7 +32,7 @@ extension ASUI_NM_gm_Tests {
     
     func test_that_when_the_TextField_has_an_odd_number_of_characters_then_the_block_cursor_ends_up_right_on_the_character_in_the_middle_of_the_line() {
         let textInAXFocusedElement = "123456789 987654321 123456789 987654321"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         
         applyMove { asNormalMode.gZero(on: $0) }
@@ -45,7 +45,7 @@ extension ASUI_NM_gm_Tests {
     
     func test_that_if_the_TextField_is_empty_it_works_and_does_not_create_the_armageddon() {
         let textInAXFocusedElement = ""
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         
         applyMove { asNormalMode.gZero(on: $0) }
@@ -68,7 +68,7 @@ ok so now it's gonna be even cuter
 because we're having something ❤️‍🔥️ere hey
 so let's gooooo brandon
 """        
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         
         applyMove { asNormalMode.gk(on: $0) }
@@ -85,7 +85,7 @@ ok so now it's gonna be even cuter
 because we're having something here hey
 so let's gooooo brandon
 """        
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         
         applyMove { asNormalMode.gk(on: $0) }
@@ -102,7 +102,7 @@ ok so now we're gonna try this and
 
 see if it works ok?
 """        
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         
         applyMove { asNormalMode.gk(on: $0) }

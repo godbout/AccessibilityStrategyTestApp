@@ -22,7 +22,7 @@ extension ASUI_VML_pWhenLastYankStyleWasLinewise_Tests {
     
     func test_that_it_replaces_the_current_Linewise_selection_and_the_block_cursor_goes_to_the_firstNonBlank_and_if_the_previously_copied_Linewise_text_had_a_Newline_it_removes_it() {
         let textInAXFocusedElement = "gonna select the whole line and replace it and remove linefeed in copied text"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asVisualMode.VFromNormalMode(on: $0) }
         copyToClipboard(text: "  😂️ext to be copied\n")
@@ -36,7 +36,7 @@ extension ASUI_VML_pWhenLastYankStyleWasLinewise_Tests {
     
     func test_that_for_TF_the_replaced_text_is_copied_and_available_in_the_Pasteboard_and_that_it_keeps_the_LYS_to_Linewise() {
         let textInAXFocusedElement = "gonna select the whole line and replace it and remove linefeed in copied text"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asVisualMode.VFromNormalMode(on: $0) }
         copyToClipboard(text: "  😂️ext to be copied\n")
@@ -61,7 +61,7 @@ lines, i would paste them above or under where
 i wanted them, and delete the old ones. but everything
 can be done in one go with VM P!
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 2, on: $0) }
         applyMove { asVisualMode.VFromNormalMode(on: $0) }
@@ -92,7 +92,7 @@ if the selection doesn't include the last line
 then pasting will add a linefeed to the previously copied text
 even if there was none
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asVisualMode.VFromNormalMode(on: $0) }
@@ -116,7 +116,7 @@ if the selection includes the last line
 we gonna have to remove the
 linefeed from the copied text
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 2, on: $0) }
         applyMove { asVisualMode.VFromNormalMode(on: $0) }
@@ -140,7 +140,7 @@ caret needs to go
 to the first non blank
 of new pasted text
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asVisualMode.VFromNormalMode(on: $0) }
@@ -170,7 +170,7 @@ and replaced
 is gonna get copied
 in the clipboard
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 2, on: $0) }
         applyMove { asVisualMode.VFromNormalMode(on: $0) }
@@ -191,7 +191,7 @@ extension ASUI_VML_pWhenLastYankStyleWasLinewise_Tests {
     
     func test_that_on_TextFields_when_it_is_called_in_PGR_Mode_it_does_delete_or_paste_in_UI_Elements_receptive_to_PGR() {
         let textInAXFocusedElement = "check that it works in PGR too"
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asVisualMode.VFromNormalMode(on: $0) }
         copyToClipboard(text: "pasta\n")
@@ -209,7 +209,7 @@ extension ASUI_VML_pWhenLastYankStyleWasLinewise_Tests {
 it's gonna paste twice coz
 PGR
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asVisualMode.VFromNormalMode(on: $0) }
@@ -229,7 +229,7 @@ PGR
 
     func test_that_on_TextFields_when_it_is_called_in_PGR_Mode_it_does_delete_or_paste_and_once_only_in_UI_Elements_NOT_receptive_to_PGR() {
         let textInAXFocusedElement = "check that it works in PGR too"
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asVisualMode.VFromNormalMode(on: $0) }
         copyToClipboard(text: "pasta\n")
@@ -247,7 +247,7 @@ PGR
 it's gonna paste twice coz
 PGR
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asVisualMode.VFromNormalMode(on: $0) }

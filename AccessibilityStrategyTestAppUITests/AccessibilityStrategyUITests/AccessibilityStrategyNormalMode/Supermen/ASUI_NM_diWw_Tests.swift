@@ -27,7 +27,7 @@ extension ASUI_NM_diWw_Tests {
 like honestly that one should be
    pretty😂️much     📏️traight forward if you ask me
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.zero(on: $0) }
@@ -49,7 +49,7 @@ like honestly that one should be
 repositionin🇫🇷️ofwhat
 the block cursor is important!
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.ge(on: $0) }
@@ -76,7 +76,7 @@ extension ASUI_NM_diWw_Tests {
 like honestly that one should be
    pretty-much     📏️traight forward if you ask me
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.zero(on: $0) }
@@ -98,7 +98,7 @@ like honestly that one should be
 like honestly that one should be
    pretty-much     📏️traight forward if you ask me
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.zero(on: $0) }

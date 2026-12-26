@@ -22,7 +22,7 @@ extension ASUI_NM_caBacktick_Tests {
         let textInAXFocusedElement = """
 finally dealing with the `real stuff`!
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.F(to: "l", on: $0) }
         
@@ -41,7 +41,7 @@ finally dealing with the!
         let textInAXFocusedElement = """
 finally dealing with the `real stuff`!
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.F(to: "l", on: $0) }
         

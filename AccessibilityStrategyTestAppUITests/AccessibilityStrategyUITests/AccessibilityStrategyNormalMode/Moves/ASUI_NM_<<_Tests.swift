@@ -20,7 +20,7 @@ extension ASUI_NM_leftChevronLeftChevron_Tests {
 seems that even the normal
                   🖕️ase fails LMAO
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
        
         let accessibilityElement = applyMoveBeingTested(times: 3)
@@ -45,7 +45,7 @@ extension ASUI_NM_leftChevronLeftChevron_Tests {
 seems that even the normal
        🖕️ase fails LMAO
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
        
         let accessibilityElement = applyMoveBeingTested()
@@ -65,7 +65,7 @@ seems that even the normal
   😀️as just two
  spaces
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.gk(on: $0) }
@@ -94,7 +94,7 @@ seems that even the normal
 hehe
        🖕️ase fails LMAO
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
        
         let accessibilityElement = applyMoveBeingTested(appFamily: .pgR)
@@ -116,7 +116,7 @@ seems that even the normal
 hehe
        🖕️ase fails LMAO
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
        
         let accessibilityElement = applyMoveBeingTested(appFamily: .pgR)

@@ -19,7 +19,7 @@ extension ASUI_NM_dG__Tests {
     
     func test_that_if_we_are_on_the_first_line_then_it_deletes_the_whole_text() {
         let textInAXFocusedElement = "  that's gonna delete everything even if multiple lines"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(on: $0) }
         
@@ -44,7 +44,7 @@ deletes from the current line to the end of the text
 the caret will go to the first non blank limit of the line
 before what was the current one.
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.j(on: $0) }
@@ -71,7 +71,7 @@ deletes from the current line to the end of the text
 the caret will go to the first non blank limit of the line
 before what was the current one.
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.j(on: $0) }
@@ -92,7 +92,7 @@ deletes from the current line to the end of the text
 the caret will go to the first non blank limit of the line
 before what was the current one.
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.j(on: $0) }

@@ -26,7 +26,7 @@ seems that even the normal
 🖕️ase fails LMAO
 sooome more
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asVisualMode.vFromNormalMode(on: $0) }
@@ -57,7 +57,7 @@ seems that even the normal
 some more
 and more
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.G(times: 2, on: $0) }
         applyMove { asVisualMode.vFromNormalMode(on: $0) }
@@ -82,7 +82,7 @@ a line empty means with nothing
 
 or just a linefeed
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         applyMove { asVisualMode.vFromNormalMode(on: $0) }
@@ -113,7 +113,7 @@ seems that even the normal
 some more
 and more
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.G(times: 2, on: $0) }
         applyMove { asVisualMode.vFromNormalMode(on: $0) }
@@ -139,7 +139,7 @@ seems that even the normal
 some more
 and more
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.G(times: 2, on: $0) }
         applyMove { asVisualMode.vFromNormalMode(on: $0) }

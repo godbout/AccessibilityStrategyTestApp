@@ -35,7 +35,7 @@ tested
 
 properly!
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.interrogationMark(to: "ed", on: $0) }
         applyMove { asNormalMode.l(on: $0) }
@@ -69,7 +69,7 @@ tested
 
 properly!
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         
         applyMove { asNormalMode.G(times: 14, on: $0) }

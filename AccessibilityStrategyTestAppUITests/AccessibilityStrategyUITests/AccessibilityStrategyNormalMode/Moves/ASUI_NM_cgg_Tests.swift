@@ -19,7 +19,7 @@ extension ASUI_NM_cgg_Tests {
     
     func test_that_it_deletes_the_line_up_to_the_firstNonBlankLimit() {
         let textInAXFocusedElement = "    this is a single line ‼️‼️‼️"
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.F(to: "s", on: $0) }
         
@@ -47,7 +47,7 @@ need to deal with
 those faces 🥺️☹️😂️
 
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 3, on: $0) }
         
@@ -80,7 +80,7 @@ need to deal with
 those faces 🥺️☹️😂️
 
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.gj(on: $0) }
@@ -109,7 +109,7 @@ need to deal with
 those faces 🥺️☹️😂️
 
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.gj(on: $0) }

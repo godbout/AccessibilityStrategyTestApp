@@ -25,7 +25,7 @@ deletes a ton of shits the caret will go at the
 first non blank limit
     😂️f the next line (which means this one)
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.b(on: $0) }
@@ -51,7 +51,7 @@ deletes a ton of shits the caret will go at the
 first non blank limit
     😂️f the next line (which means this one)
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.b(on: $0) }
@@ -71,7 +71,7 @@ deletes a ton of shits the caret will go at the
 first non blank limit
     😂️f the next line (which means this one)
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.b(on: $0) }

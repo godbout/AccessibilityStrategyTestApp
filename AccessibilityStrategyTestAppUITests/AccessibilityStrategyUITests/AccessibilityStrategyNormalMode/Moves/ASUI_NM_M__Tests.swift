@@ -36,7 +36,7 @@ tested
 
 properly!
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.G(times: 7, on: $0) }
         

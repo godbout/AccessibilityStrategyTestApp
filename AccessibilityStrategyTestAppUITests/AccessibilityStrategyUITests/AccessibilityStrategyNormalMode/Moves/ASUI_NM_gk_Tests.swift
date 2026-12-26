@@ -23,7 +23,7 @@ of lines and see
 what that shit
 does
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.dollarSign(on: $0) }
         applyMove { asNormalMode.h(on: $0) }
@@ -43,7 +43,7 @@ of lines and see
 what that shit
 doe😂️
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.dollarSign(on: $0) }
         applyMove { asNormalMode.h(on: $0) }
@@ -69,7 +69,7 @@ it should go up
 to the same column
 """
 
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(on: $0) }
         applyMove { asNormalMode.h(on: $0) }
@@ -88,7 +88,7 @@ the previous shorter
 than the previous shorter than...
 """
 
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(on: $0) }
         applyMove { asNormalMode.h(on: $0) }
@@ -106,7 +106,7 @@ a pretty long line i would believe
 a shorter line
 another quite long line
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(on: $0) }
         applyMove { asNormalMode.h(on: $0) }
@@ -130,7 +130,7 @@ a the first line
 k should do
 nothing ankulay
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.h(on: $0) }
@@ -148,7 +148,7 @@ current line column
 is equal
 to previ ous line length
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.dollarSign(on: $0) }
         
@@ -165,7 +165,7 @@ with the last line
 empty
 
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(on: $0) }
         applyMove { asNormalMode.gj(on: $0) }
@@ -189,7 +189,7 @@ coz used $ to go end of line📏️
 globalColumnNumber is nil
 """
 
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.dollarSign(on: $0) }
         

@@ -17,7 +17,7 @@ extension ASUI_NM_pForLastYankStyleCharacterwise_Tests {
     
     func test_that_in_normal_setting_it_pastes_the_text_after_the_block_cursor_and_the_block_cursor_ends_up_at_the_end_of_the_pasted_text() {
         let textInAXFocusedElement = "we go😂️😂️😂️nna paste some 💩️"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         copyToClipboard(text: "text to 🥞️🥞️🥞️ paste!!!🥠️")
@@ -31,7 +31,7 @@ extension ASUI_NM_pForLastYankStyleCharacterwise_Tests {
     
     func test_that_if_the_text_to_paste_is_empty_it_does_not_move() {
         let textInAXFocusedElement = "possible because of PGR"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(on: $0) }
         copyToClipboard(text: "")
@@ -55,7 +55,7 @@ time to paste
 in TextViews
 ho ho ho
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.gk(on: $0) }
@@ -81,7 +81,7 @@ time to paste
 in TextViews
 ho ho ho
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.gk(on: $0) }
@@ -108,7 +108,7 @@ gonna have an empty line
 
 here's the last one
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.gk(on: $0) }
@@ -132,7 +132,7 @@ still possible coz of PGR
 
 and fucking AX restrictions in browsers
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         applyMove { asNormalMode.k(on: $0) }
@@ -158,7 +158,7 @@ extension ASUI_NM_pForLastYankStyleCharacterwise_Tests {
     
     func test_that_on_TextFields_when_it_is_called_in_PGR_Mode_it_does_delete_or_paste_in_UI_Elements_receptive_to_PGR() {
         let textInAXFocusedElement = "we go😂️😂️😂️nna paste some 💩️"
-        app.webViews.textFields.firstMatch.tap()
+        app.webViews.textFields.firstMatch.click()
         app.webViews.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         copyToClipboard(text: "text to 🥞️🥞️🥞️ paste!!!🥠️")
@@ -177,7 +177,7 @@ time to paste
 in TextViews
 ho ho ho
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.gk(on: $0) }
@@ -200,7 +200,7 @@ ho ho ho
     
     func test_that_on_TextFields_when_it_is_called_in_PGR_Mode_it_does_delete_or_paste_and_once_only_in_UI_Elements_NOT_receptive_to_PGR() {
         let textInAXFocusedElement = "we go😂️😂️😂️nna paste some 💩️"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         copyToClipboard(text: "text to 🥞️🥞️🥞️ paste!!!🥠️")
@@ -219,7 +219,7 @@ time to paste
 in TextViews
 ho ho ho
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.gk(on: $0) }
@@ -246,7 +246,7 @@ time to paste
 in TextViews
 ho ho ho
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.gk(on: $0) }

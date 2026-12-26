@@ -28,7 +28,7 @@ TextAreas
         )
         
         let textInAXFocusedElement = text
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         
         let conversionSucceeded = AccessibilityTextElementAdaptor.toAXFocusedElement(from: element)
@@ -63,7 +63,7 @@ TextAreas
         )
         
         let textInAXFocusedElement = text
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
        
         let conversionSucceeded = AccessibilityTextElementAdaptor.toAXFocusedElement(from: element)

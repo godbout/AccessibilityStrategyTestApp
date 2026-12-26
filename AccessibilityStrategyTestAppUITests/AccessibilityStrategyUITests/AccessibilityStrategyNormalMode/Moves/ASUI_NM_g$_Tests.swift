@@ -24,7 +24,7 @@ should be awesome to use
   actually nobody uses count😂️          
 LMAO
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.w(on: $0) }
@@ -43,7 +43,7 @@ should be awesome to use
   actually nobody uses count😂️          
 LMAO
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.w(on: $0) }
@@ -63,7 +63,7 @@ extension ASUI_NM_g$_Tests {
     
     func test_that_if_the_line_ends_does_not_end_with_a_Newline_it_goes_one_character_before_the_end() {
         let textInAXFocusedElement = "hello world and that's a long one that we gonna wrap 🗺️"
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(times: 6, on: $0) }
         
@@ -81,7 +81,7 @@ the ColumnNumbers don't get set to nil
 as this only happens for
 $
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gk(on: $0) }
         
@@ -103,7 +103,7 @@ indeed that is a multiline
 and yes my friend they all
 gonna be wrapped
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.f(to: "u", on: $0) }
@@ -121,7 +121,7 @@ g$ shouldn't go up one else
 
 it's a bug! my friend hehehehe
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.k(on: $0) }
         

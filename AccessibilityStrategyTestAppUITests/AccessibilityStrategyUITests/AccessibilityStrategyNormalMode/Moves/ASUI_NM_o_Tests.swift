@@ -18,7 +18,7 @@ extension ASUI_NM_o_Tests {
     
     func test_that_for_a_TextField_it_does_nothing() {
         let textInAXFocusedElement = "o shouldn't do anything in a TextField!"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(times: 18, on: $0) }
         
@@ -41,7 +41,7 @@ extension ASUI_NM_o_Tests {
 that's a multiline and o will create a new line
 between the first file line and the second file line
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.f(to: "i", on: $0) }
@@ -64,7 +64,7 @@ between the first file line and the second file line
 now that's gonna be a multiline but we will put the caret at the last line
 that doesn't end with a linefeed and it's still gonna work coz 🪄️🪄️🪄️ we're genius
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         applyMove { asNormalMode.gk(times: 2, on: $0) }
@@ -88,7 +88,7 @@ yeah so it always seems easy but actually it's fucking hard
 
 and i'm doing this not because i'm a genius but because i'm pretty dumb LMAO
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.k(on: $0) }
@@ -114,7 +114,7 @@ like
     there's some s🙃️ace
 so the new line follows that
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.B(on: $0) }
@@ -138,7 +138,7 @@ so the new line follows that
 caret on empty last line
 
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         
@@ -166,7 +166,7 @@ extension ASUI_NM_o_Tests {
 caret on empty last line
 
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         
@@ -188,7 +188,7 @@ caret on empty last line
 that's a multiline and o will create a new line
 between the first file line and the second file line
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.f(times: 1, to: "i", on: $0) }
@@ -211,7 +211,7 @@ between the first file line and the second file line
 caret on empty last line
 
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         
@@ -233,7 +233,7 @@ caret on empty last line
 that's a multiline and o will create a new line
 between the first file line and the second file line
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.f(times: 1, to: "i", on: $0) }

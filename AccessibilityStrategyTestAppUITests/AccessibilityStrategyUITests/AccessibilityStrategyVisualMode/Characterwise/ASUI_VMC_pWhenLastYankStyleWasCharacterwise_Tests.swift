@@ -22,7 +22,7 @@ extension ASUI_VMC_pWhenLastYankStyleWasCharacterwise_Tests {
     
     func test_that_it_replaces_the_current_Characterwise_selection_and_the_block_cursor_ends_up_at_the_end_of_the_pasted_text_and_if_the_previous_copied_Characterwise_text_ended_with_a_Newline_it_gets_removed() {
         let textInAXFocusedElement = "we gonna select some text and replace it by pasting"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(times: 4, on: $0) }
         applyMove { asVisualMode.vFromNormalMode(on: $0) }
@@ -46,7 +46,7 @@ it maybe have been a multiliney pasting
     
     func test_that_for_TF_the_replaced_text_is_copied_and_available_in_the_Pasteboard_and_that_it_keeps_the_LYS_to_Characterwise() {
         let textInAXFocusedElement = "gonna select the whole line and replace it and remove linefeed in copied text"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.b(times: 4, on: $0) }
@@ -71,7 +71,7 @@ extension ASUI_VMC_pWhenLastYankStyleWasCharacterwise_Tests {
 this is when the copied
 text doesn't have a linefeed
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.w(on: $0) }
@@ -95,7 +95,7 @@ text doesn't have a linefeed
 this is when the copied
 text does have a linefeed
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.w(on: $0) }
@@ -121,7 +121,7 @@ gonna have an empty line
 
 here's the last one
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.gk(on: $0) }
@@ -146,7 +146,7 @@ and replaced
 is gonna get copied
 in the clipboard
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 2, on: $0) }
         applyMove { asNormalMode.w(on: $0) }
@@ -168,7 +168,7 @@ extension ASUI_VMC_pWhenLastYankStyleWasCharacterwise_Tests {
     
     func test_that_on_TextFields_when_it_is_called_in_PGR_Mode_it_does_delete_or_paste_in_UI_Elements_receptive_to_PGR() {
         let textInAXFocusedElement = "check that it works in PGR too"
-        app.webViews.textFields.firstMatch.tap()
+        app.webViews.textFields.firstMatch.click()
         app.webViews.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(times: 5, on: $0) }
         applyMove { asVisualMode.vFromNormalMode(on: $0) }
@@ -188,7 +188,7 @@ extension ASUI_VMC_pWhenLastYankStyleWasCharacterwise_Tests {
 it's gonna paste twice coz
 PGR
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.dollarSign(on: $0) }
@@ -212,7 +212,7 @@ somewhereR
     
     func test_that_on_TextFields_when_it_is_called_in_PGR_Mode_it_does_delete_or_paste_and_once_only_in_UI_Elements_NOT_receptive_to_PGR() {
         let textInAXFocusedElement = "check that it works in PGR too"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(times: 5, on: $0) }
         applyMove { asVisualMode.vFromNormalMode(on: $0) }
@@ -232,7 +232,7 @@ somewhereR
 it's gonna paste twice coz
 PGR
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.dollarSign(on: $0) }

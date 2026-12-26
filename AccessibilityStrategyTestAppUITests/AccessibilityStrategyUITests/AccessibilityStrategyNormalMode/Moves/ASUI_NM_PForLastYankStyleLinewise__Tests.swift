@@ -18,7 +18,7 @@ extension ASUI_NM_PForLastYankStyleLinewise_Tests {
     
     func test_that_even_if_the_last_yank_was_linewise_it_still_pastes_as_characterwise_at_the_caret_location_and_the_block_cursor_ends_up_at_the_end_of_the_pasted_text() {
         let textInAXFocusedElement = "P linewise for TF is still pasted characterwise!"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.zero(on: $0) }
@@ -33,7 +33,7 @@ extension ASUI_NM_PForLastYankStyleLinewise_Tests {
     
     func test_that_when_the_last_yank_was_linewise_and_the_line_was_ending_with_a_Newline_the_Newline_is_not_pasted_in_the_TextField() {
         let textInAXFocusedElement = "P should not paste linefeeds in the TF"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(on: $0) }
         applyMove { asNormalMode.h(on: $0) }
@@ -59,7 +59,7 @@ the current line is gonna
 shift and thew new one is gonna be
 pasted at the current line place
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.b(on: $0) }
@@ -87,7 +87,7 @@ so now we gonna
 have to move the caret
 to the first non blank of the copied line
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.ge(on: $0) }
@@ -114,7 +114,7 @@ on the last line and
 enforce a linefeed
 
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         copyToClipboard(text: "test 3 of The 3 Cases for TextArea linewise P")
         
@@ -140,7 +140,7 @@ extension ASUI_NM_PForLastYankStyleLinewise_Tests {
     
     func test_that_on_TextFields_when_it_is_called_in_PGR_Mode_it_does_delete_or_paste_in_UI_Elements_receptive_to_PGR() {
         let textInAXFocusedElement = "P linewise for TF is still pasted characterwise!"
-        app.webViews.textFields.firstMatch.tap()
+        app.webViews.textFields.firstMatch.click()
         app.webViews.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.zero(on: $0) }
@@ -161,7 +161,7 @@ the current line is gonna
 shift and thew new one is gonna be
 pasted at the current line place
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.b(on: $0) }
@@ -186,7 +186,7 @@ pasted at the current line place
     
     func test_that_on_TextFields_when_it_is_called_in_PGR_Mode_it_does_delete_or_paste_and_once_only_in_UI_Elements_NOT_receptive_to_PGR() {
         let textInAXFocusedElement = "P linewise for TF is still pasted characterwise!"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.zero(on: $0) }
@@ -207,7 +207,7 @@ the current line is gonna
 shift and thew new one is gonna be
 pasted at the current line place
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.b(on: $0) }
@@ -237,7 +237,7 @@ the current line is gonna
 shift and thew new one is gonna be
 pasted at the current line place
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.b(on: $0) }

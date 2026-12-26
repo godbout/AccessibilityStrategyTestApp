@@ -26,7 +26,7 @@ inner paragraph
 
 oh yeah
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 3, on: $0) }
         applyMove { asNormalMode.e(times: 2, on: $0) }
@@ -56,7 +56,7 @@ inner paragraph
 
 oh yeah
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 4, on: $0) }
         applyMove { asNormalMode.f(times: 2, to: "r", on: $0) }
@@ -85,7 +85,7 @@ this is some
 
 oh yeah
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.dollarSign(on: $0) }
         applyMove { asNormalMode.gk(times: 2, on: $0) }
@@ -119,7 +119,7 @@ one more
 
 shit in PGR
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         applyMove { asNormalMode.k(on: $0) }
@@ -150,7 +150,7 @@ one more
 
 shit in PGR
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         applyMove { asNormalMode.k(on: $0) }

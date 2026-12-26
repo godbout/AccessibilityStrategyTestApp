@@ -21,7 +21,7 @@ extension The3CasesTests {
     
     func test_that_we_grab_a_correct_AccessibilityTextElement_when_the_TextField_is_empty() {
         let textInAXFocusedElement = ""
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         
         let accessibilityElement = AccessibilityTextElementAdaptor.fromAXFocusedElement()
@@ -47,7 +47,7 @@ extension The3CasesTests {
     
     func test_that_we_grab_a_correct_AccessibilityTextElement_when_the_TextView_is_empty() {
         let textInAXFocusedElement = ""
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         
         let accessibilityElement = AccessibilityTextElementAdaptor.fromAXFocusedElement()
@@ -72,7 +72,7 @@ and i'm still having fun
 😅️
 
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         
         let accessibilityElement = AccessibilityTextElementAdaptor.fromAXFocusedElement()
@@ -103,7 +103,7 @@ started working with HLM zz
 visibleArea etc
 .
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         
         let accessibilityElement = AccessibilityTextElementAdaptor.fromAXFocusedElement()

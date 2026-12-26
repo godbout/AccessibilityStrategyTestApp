@@ -22,7 +22,7 @@ ultimately this will show that this move is calling its `c` counterpart and that
 it will reposition the caret a😂️d block cursor correctly
 and that has to include emojis
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         applyMove { asNormalMode.k(on: $0) }

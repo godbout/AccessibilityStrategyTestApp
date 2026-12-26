@@ -27,7 +27,7 @@ coz like come on there's so me shits inside.
             )!
         )
 
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(text)
 
         let conversionSucceeded = AccessibilityTextElementAdaptor.toAXFocusedElement(from: element)
@@ -61,7 +61,7 @@ hallelujah
             )!
         )
 
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(text)
 
         let conversionSucceeded = AccessibilityTextElementAdaptor.toAXFocusedElement(from: element)
@@ -97,7 +97,7 @@ that long.
             )!
         )
 
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(text)
         
         // this is where we mock a bug in a move that sets a wrong caretLocation that will

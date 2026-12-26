@@ -19,7 +19,7 @@ extension ASUI_NM_gCaret_Tests {
     
     func test_that_in_normal_case_it_goes_to_the_first_NonBlank_of_the_line() {
         let textInAXFocusedElement = "    hehe ankulay that's a long like that we gonna wrap"
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         
@@ -37,7 +37,7 @@ with a last line
 without a linefeed but with spaces
                       
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         
@@ -61,7 +61,7 @@ empty line has a linefeed
                       
  yes
 """        
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.k(on: $0) }
         

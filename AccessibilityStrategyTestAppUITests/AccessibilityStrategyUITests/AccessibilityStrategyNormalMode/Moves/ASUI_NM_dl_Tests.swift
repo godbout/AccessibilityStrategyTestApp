@@ -19,7 +19,7 @@ extension ASUI_NM_dl_Tests {
     
     func test_that_in_normal_setting_it_deletes_the_character_after_the_caret_location() {
         let textInAXFocusedElement = "x should delete the right character"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(on: $0) }
         
@@ -35,7 +35,7 @@ extension ASUI_NM_dl_Tests {
 repositionin🇫🇷️o
 the block cursor is important!
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.ge(on: $0) }
@@ -63,7 +63,7 @@ so we're on the last
 character of the last line
 that is not an empty line🤡️🤡️
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         
@@ -85,7 +85,7 @@ next line is gonna be empty!
 
 but shouldn't be deleted
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.gk(on: $0) }
@@ -108,7 +108,7 @@ but shouldn't be deleted
 shouldn't jump up on this line!
 ☀️
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         
@@ -128,7 +128,7 @@ shouldn't jump up on this line!
 💥️
 x
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         
@@ -151,7 +151,7 @@ extension ASUI_NM_dl_Tests {
     
     func test_that_in_normal_setting_when_it_is_called_in_PGR_Mode_it_does_delete_or_paste_in_UI_Elements_receptive_to_PGR() {
         let textInAXFocusedElement = "x should delete the right character"
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(on: $0) }
         
@@ -168,7 +168,7 @@ so we're on the last
 character of the last line
 that is not an empty line🤡️🤡️
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         
@@ -186,7 +186,7 @@ that is not an empty line🤡️
     
     func test_that_in_normal_setting_when_it_is_called_in_PGR_Mode_it_does_delete_or_paste_and_once_only_in_UI_Elements_NOT_receptive_to_PGR() {
         let textInAXFocusedElement = "x should delete the right character"
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(on: $0) }
         
@@ -203,7 +203,7 @@ so we're on the last
 character of the last line
 that is not an empty line🤡️🤡️
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         

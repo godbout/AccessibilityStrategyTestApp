@@ -21,7 +21,7 @@ extension ASUI_NM_dh_Tests {
     
     func test_that_in_normal_setting_it_deletes_the_character_before_the_caret_location() {
         let textInAXFocusedElement = "X should delete the right character😂️😂️😂️😂️"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(on: $0) }
         
@@ -44,7 +44,7 @@ so we're at the start of the second line
 and a shouldn't get deleted and
 we should stay there
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.k(on: $0) }
         applyMove { asNormalMode.zero(on: $0) }
@@ -69,7 +69,7 @@ extension ASUI_NM_dh_Tests {
     
     func test_that_when_it_is_called_in_PGR_Mode_it_does_delete_or_paste_in_UI_Elements_receptive_to_PGR() {
         let textInAXFocusedElement = "X should delete the right character😂️😂️😂️😂️"
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(on: $0) }
         
@@ -82,7 +82,7 @@ extension ASUI_NM_dh_Tests {
     
     func test_that_when_it_is_called_in_PGR_Mode_it_does_delete_or_paste_and_once_only_in_UI_Elements_NOT_receptive_to_PGR() {
         let textInAXFocusedElement = "X should delete the right character😂️😂️😂️😂️"
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(on: $0) }
         

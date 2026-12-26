@@ -16,7 +16,7 @@ extension ASUI_NM_pForLastYankStyleLinewise_Tests {
 
     func test_that_even_if_the_last_yank_was_linewise_it_still_pastes_as_characterwise_after_the_block_cursor_and_the_block_cursor_ends_up_at_the_end_of_the_pasted_text() {
         let textInAXFocusedElement = "linewise for TF is still pasted characterwise!"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.zero(on: $0) }
@@ -31,7 +31,7 @@ extension ASUI_NM_pForLastYankStyleLinewise_Tests {
 
     func test_that_when_the_last_yank_was_linewise_and_the_line_was_ending_with_a_Newline_the_linfeed_is_not_pasted_in_the_TextField() {
         let textInAXFocusedElement = "we should not paste linefeeds in the TF"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(on: $0) }
         applyMove { asNormalMode.h(on: $0) }
@@ -57,7 +57,7 @@ on a line that is not
 the last so there's already
 a linefeed at the end of the line
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.b(on: $0) }
@@ -84,7 +84,7 @@ when we yank the last line it doesn't contain
 a linefeed but a linefeed should be pasted
 if we are not pasting on the last line
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.b(on: $0) }
@@ -111,7 +111,7 @@ after the last line
 so we need to add the linefeed
 ourselves
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.h(on: $0) }
@@ -137,7 +137,7 @@ so now we gonna
 have to move the caret
 to the first non blank of the copied line
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.ge(on: $0) }
@@ -164,7 +164,7 @@ after a new line and
 not add a linefeed
 
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         copyToClipboard(text: "test 3 of The 3 Cases for TextArea linewise\n")
         
@@ -190,7 +190,7 @@ extension ASUI_NM_pForLastYankStyleLinewise_Tests {
     
     func test_that_on_TextFields_when_it_is_called_in_PGR_Mode_it_does_delete_or_paste_in_UI_Elements_receptive_to_PGR() {
         let textInAXFocusedElement = "linewise for TF is still pasted characterwise!"
-        app.webViews.textFields.firstMatch.tap()
+        app.webViews.textFields.firstMatch.click()
         app.webViews.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.zero(on: $0) }
@@ -211,7 +211,7 @@ on a line that is not
 the last so there's already
 a linefeed at the end of the line
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.b(on: $0) }
@@ -235,7 +235,7 @@ a linefeed at the end of the line
     
     func test_that_on_TextFields_when_it_is_called_in_PGR_Mode_it_does_delete_or_paste_and_once_only_in_UI_Elements_NOT_receptive_to_PGR() {
         let textInAXFocusedElement = "linewise for TF is still pasted characterwise!"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.zero(on: $0) }
@@ -256,7 +256,7 @@ on a line that is not
 the last so there's already
 a linefeed at the end of the line
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.b(on: $0) }
@@ -285,7 +285,7 @@ on a line that is not
 the last so there's already
 a linefeed at the end of the line
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.b(on: $0) }
@@ -321,7 +321,7 @@ so if the Clipboard is empty
 and we paste the Linewise at the last line
 it actually works lol
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.G(on: $0) }
         copyToClipboard(text: "")
@@ -345,7 +345,7 @@ it actually works lol
 pasting a blank line shouldn't
 put the caret in weird places
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         copyToClipboard(text: "        ")
@@ -369,7 +369,7 @@ so this is when the copied line
 is blank and we paste on
 the last line
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         applyMove { asNormalMode.b(on: $0) }
@@ -394,7 +394,7 @@ so if the Clipboard holds a linefeed
 and we paste Linewise at the last line
 it should work hehe
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.G(on: $0) }
         copyToClipboard(text: "\n")
@@ -419,7 +419,7 @@ many many
 linefeeds
 at the last line
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.G(on: $0) }
         copyToClipboard(text: "\n\n\n\n\n\n")
@@ -449,7 +449,7 @@ doesn't need to be
 at the last line
 to fail LOL
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         copyToClipboard(text: "\n\n\n\n\n\n")

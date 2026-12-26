@@ -18,7 +18,7 @@ extension ASUI_NM_PForLastYankStyleCharacterwise_Tests {
     
     func test_that_in_normal_setting_it_pastes_the_text_at_the_caret_position_and_the_block_cursor_ends_up_at_the_end_of_the_pasted_text() {
         let textInAXFocusedElement = "🍕️🍕️🍕️"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         copyToClipboard(text: "text to pasta 🍕️!!🍔️")
@@ -32,7 +32,7 @@ extension ASUI_NM_PForLastYankStyleCharacterwise_Tests {
     
     func test_that_even_if_the_last_yank_was_linewise_it_still_pastes_as_characterwise_at_the_caret_location_and_the_block_cursor_ends_up_at_the_end_of_the_pasted_text() {
         let textInAXFocusedElement = "P linewise for TF is still pasted characterwise!"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.zero(on: $0) }
@@ -47,7 +47,7 @@ extension ASUI_NM_PForLastYankStyleCharacterwise_Tests {
     
     func test_that_when_the_last_yank_was_linewise_and_the_line_was_ending_with_a_Newline_the_Newline_is_not_pasted_in_the_TextField() {
         let textInAXFocusedElement = "P should not paste linefeeds in the TF"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(on: $0) }
         applyMove { asNormalMode.h(on: $0) }
@@ -62,7 +62,7 @@ extension ASUI_NM_PForLastYankStyleCharacterwise_Tests {
     
     func test_that_if_the_text_to_paste_is_empty_it_does_not_move_backwards() {
         let textInAXFocusedElement = "possible because of PGR"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         copyToClipboard(text: "")
@@ -86,7 +86,7 @@ time to paste
 in TextViews
 ho ho ho
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.gk(on: $0) }
@@ -112,7 +112,7 @@ time to paste
 in TextViews
 ho ho ho
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.gk(on: $0) }
@@ -139,7 +139,7 @@ gonna have an empty line
 
 here's the last one
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.gk(on: $0) }
@@ -163,7 +163,7 @@ still possible coz of PGR
 
 and fucking AX restrictions in browsers
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.l(on: $0) }
         applyMove { asNormalMode.k(on: $0) }
@@ -189,7 +189,7 @@ extension ASUI_NM_PForLastYankStyleCharacterwise_Tests {
     
     func test_that_on_TextFields_when_it_is_called_in_PGR_Mode_it_does_delete_or_paste_in_UI_Elements_receptive_to_PGR() {
         let textInAXFocusedElement = "🍕️🍕️🍕️"
-        app.webViews.textFields.firstMatch.tap()
+        app.webViews.textFields.firstMatch.click()
         app.webViews.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         copyToClipboard(text: "text to pasta 🍕️!!🍔️")
@@ -208,7 +208,7 @@ time to paste
 in TextViews
 ho ho ho
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.gk(on: $0) }
@@ -232,7 +232,7 @@ ho ho ho
     
     func test_that_on_TextFields_when_it_is_called_in_PGR_Mode_it_does_delete_or_paste_and_once_only_in_UI_Elements_NOT_receptive_to_PGR() {
         let textInAXFocusedElement = "🍕️🍕️🍕️"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         copyToClipboard(text: "text to pasta 🍕️!!🍔️")
@@ -251,7 +251,7 @@ time to paste
 in TextViews
 ho ho ho
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.gk(on: $0) }
@@ -279,7 +279,7 @@ time to paste
 in TextViews
 ho ho ho
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.h(on: $0) }
         applyMove { asNormalMode.gk(on: $0) }

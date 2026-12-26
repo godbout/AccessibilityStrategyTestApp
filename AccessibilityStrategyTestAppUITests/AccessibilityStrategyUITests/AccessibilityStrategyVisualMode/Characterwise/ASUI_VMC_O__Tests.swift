@@ -23,7 +23,7 @@ extension ASUI_VMC_O_Tests {
 when using O whether in Characterwise or Linewise
 the globalColumnNunbers have to get recalculated!
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(on: $0) }
         applyMove { asVisualMode.vFromNormalMode(on: $0) }

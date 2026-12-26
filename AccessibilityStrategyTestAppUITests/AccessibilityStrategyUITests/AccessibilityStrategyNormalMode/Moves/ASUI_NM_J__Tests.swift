@@ -19,7 +19,7 @@ extension ASUI_NM_J__Tests {
 gonna try to fuse line 1
 with line 2
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         
@@ -39,7 +39,7 @@ gonna try to fuse line 1 with line 2
 gonna try to fuse line 1
     with line 2
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         
@@ -60,7 +60,7 @@ next line is empty and it works differently
 
 LMAO
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         
@@ -87,7 +87,7 @@ extension ASUI_NM_J__Tests {
 gonna try to fuse line 1
 with line 2
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         
@@ -107,7 +107,7 @@ gonna try to fuse line 1 with line 2
 gonna try to fuse line 1
 with line 2
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         

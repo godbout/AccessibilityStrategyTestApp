@@ -18,7 +18,7 @@ class NonTextElementsTests: ATEA_BaseTests {}
 extension NonTextElementsTests {
     
     func test_that_trying_to_convert_something_else_than_the_TextField_or_TextView_returns_nil() {
-        app.buttons.firstMatch.tap()
+        app.buttons.firstMatch.click()
         
         let accessibilityElement = AccessibilityTextElementAdaptor.fromAXFocusedElement()
         

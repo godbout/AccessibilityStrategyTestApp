@@ -25,7 +25,7 @@ globalColumnNumber is nil
 coz used $ to go end of line📏️
 and also to the end of the next next line!
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.w(on: $0) }

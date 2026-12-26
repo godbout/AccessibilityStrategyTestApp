@@ -21,7 +21,7 @@ extension ASUI_NM_ddgDollarSign_Tests {
     
     func test_that_if_a_file_line_does_not_end_with_a_Newline_it_deletes_from_the_caret_to_the_end_of_the_line() {
         let textInAXFocusedElement = "this time the line will not end with a linefeed so C should delete from the caret till the end!"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.w(times: 2, on: $0) }
@@ -45,7 +45,7 @@ extension ASUI_NM_ddgDollarSign_Tests {
 C will now work with file lines and is supposed to del☀️te from the caret ☀️ to before the linefeed
 and of course this is in the case there is a linefeed at the end of the line.
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.f(times: 3, to: "t", on: $0) }
@@ -68,7 +68,7 @@ now we have an empty line and C should behave
 
 and not delete that fucking shit
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.b(on: $0) }
@@ -97,7 +97,7 @@ extension ASUI_NM_ddgDollarSign_Tests {
 C will now work with file lines and is supposed to delete from the caret ☀️ to before the linefeed
 and of course this is in the case there is a linefeed at the end of the line.
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.f(times: 3, to: "t", on: $0) }
@@ -119,7 +119,7 @@ and of course this is in the case there is a linefeed at the end of the line.
 C will now work with file lines and is supposed to delete from the caret ☀️ to before the linefeed
 and of course this is in the case there is a linefeed at the end of the line.
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(on: $0) }
         applyMove { asNormalMode.f(times: 3, to: "t", on: $0) }

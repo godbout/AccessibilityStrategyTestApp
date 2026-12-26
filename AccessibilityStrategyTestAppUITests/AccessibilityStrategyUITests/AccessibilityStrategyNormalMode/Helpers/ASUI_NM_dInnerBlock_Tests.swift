@@ -28,7 +28,7 @@ extension ASUI_NM_dInnerBlock_Tests {
 
     func test_that_it_there_is_no_innerBlock_found_it_bips_and_does_not_copy_anything_and_does_not_change_the_LastYankStyle() {
         let textInAXFocusedElement = "no block here"
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(on: $0) }
         copyToClipboard(text: "some fake shit")
@@ -48,7 +48,7 @@ extension ASUI_NM_dInnerBlock_Tests {
 
     func test_that_it_gets_the_content_between_two_brackets_on_a_same_line_and_does_not_Bip_and_sets_the_LastYankStyle_to_Characterwise() {
         let textInAXFocusedElement = "now th😄️at is ( some stuff 😄️😄️😄️on the same ) line😄️"
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.b(times: 5, on: $0) }
         copyToClipboard(text: "some fake shit")
@@ -79,7 +79,7 @@ this case is when { is not followed
 by a linefeed
 and } is not preceded by a linefeed
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 2, on: $0) }
         copyToClipboard(text: "some fake shit")
@@ -108,7 +108,7 @@ this case is when [ is not followed
 by a linefeed and
      ] is preceded by a linefeed
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 2, on: $0) }
         copyToClipboard(text: "some fake shit")
@@ -141,7 +141,7 @@ now that shit will get cleaned <
   will be respected!
   >
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 2, on: $0) }
         copyToClipboard(text: "some fake shit")
@@ -174,7 +174,7 @@ this work when {
 is followed by a linefeed
 and } is not preceded by a linefeed
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 2, on: $0) }
         copyToClipboard(text: "some fake shit")
@@ -206,7 +206,7 @@ this case is when (
 is followed by a linefeed and
 ) is preceded by a linefeed
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 2, on: $0) }
         copyToClipboard(text: "some fake shit")
@@ -240,7 +240,7 @@ this case is when { is not followed
 by a linefeed
 and } is not preceded by a linefeed
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 2, on: $0) }
         copyToClipboard(text: "some fake shit")
@@ -266,7 +266,7 @@ this case is when { is not followed
 by a linefeed
 and } is not preceded by a linefeed
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 2, on: $0) }
         copyToClipboard(text: "some fake shit")

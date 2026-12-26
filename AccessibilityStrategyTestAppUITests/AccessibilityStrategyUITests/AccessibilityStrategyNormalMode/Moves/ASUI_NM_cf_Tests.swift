@@ -19,7 +19,7 @@ extension ASUI_NM_cf_Tests {
     
     func test_that_it_implements_the_count_system() {
         let textInAXFocusedElement = "here we gonna delete up to 🕑️ characters rather than 🦴️!"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.slash(to: "e up", on: $0) }
@@ -40,7 +40,7 @@ extension ASUI_NM_cf_Tests {
     
     func test_that_in_normal_setting_it_selects_the_text_from_the_caret_to_the_character_found() {
         let textInAXFocusedElement = "😂️😂️😂️😂️ gonna use cf on this sentence"
-        app.textFields.firstMatch.tap()
+        app.textFields.firstMatch.click()
         app.textFields.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.l(on: $0) }
@@ -59,7 +59,7 @@ gonna look
 for a character
 that is not there
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.zero(on: $0) }
         applyMove { asNormalMode.gk(on: $0) }
@@ -90,7 +90,7 @@ cf on a multiline
 should work
 on a line
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gg(times: 2, on: $0) }
         
@@ -119,7 +119,7 @@ cf on a multiline
 should work
 on a line
 """
-        app.webViews.textViews.firstMatch.tap()
+        app.webViews.textViews.firstMatch.click()
         app.webViews.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gk(on: $0) }
         applyMove { asNormalMode.zero(on: $0) }
@@ -143,7 +143,7 @@ cf on a multiline
 should work
 on a line
 """
-        app.textViews.firstMatch.tap()
+        app.textViews.firstMatch.click()
         app.textViews.firstMatch.typeText(textInAXFocusedElement)
         applyMove { asNormalMode.gk(on: $0) }
         applyMove { asNormalMode.zero(on: $0) }
